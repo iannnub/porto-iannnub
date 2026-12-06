@@ -269,7 +269,7 @@ server.listen(PORT, '127.0.0.1', async () => {
         const secondData = dialog?.querySelector('object[type="application/pdf"]')?.getAttribute('data') || '';
         return JSON.stringify({
           opened: !!dialog,
-          portfolioLoaded: firstData.includes('SeptianPutraRachmanHakim_Portfolio_Academy.pdf'),
+          portfolioLoaded: firstData.includes('SeptianPutraRachmanHakim_Portfolio_new.pdf'),
           cvLoaded: secondData.includes('SeptianPutraRachmanHakim_CV_Academy.pdf'),
           firstData,
           secondData

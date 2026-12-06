@@ -39,9 +39,9 @@ export function DocumentViewerModal() {
         id: 'portfolio',
         label: 'Portfolio Deck',
         shortLabel: 'Portfolio (PDF)',
-        title: 'Septian Putra Rachman Hakim - Portfolio Academy',
+        title: 'Septian Putra Rachman Hakim - Portfolio',
         url: profileData.socials.portfolioPdf,
-        filename: 'SeptianPutraRachmanHakim_Portfolio_Academy.pdf',
+        filename: 'SeptianPutraRachmanHakim_Portfolio_new.pdf',
       });
     }
     return items;

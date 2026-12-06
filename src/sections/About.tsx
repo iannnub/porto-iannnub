@@ -65,7 +65,7 @@ export function About() {
                   </button>
                   <a
                     href={profileData.socials.portfolioPdf}
-                    download="SeptianPutraRachmanHakim_Portfolio_Academy.pdf"
+                    download="SeptianPutraRachmanHakim_Portfolio_new.pdf"
                     aria-label="Save Portfolio Deck PDF"
                     className="inline-flex items-center gap-1.5 font-mono text-xs px-3.5 py-2 min-h-[44px] rounded-full bg-white/5 border border-white/15 text-secondary hover:text-white hover:border-accent-blue/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue"
                   >
