@@ -31,7 +31,7 @@ export function DocumentViewerModal() {
         shortLabel: 'CV (PDF)',
         title: 'Septian Putra Rachman Hakim - Curriculum Vitae',
         url: profileData.socials.resume,
-        filename: 'SeptianPutraRachmanHakim_CV_Academy.pdf',
+        filename: 'SeptianPutraRachmanHakim_CV.pdf',
       });
     }
     if (profileData.socials.portfolioPdf) {
