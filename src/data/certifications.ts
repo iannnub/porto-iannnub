@@ -94,6 +94,17 @@ export const certificationsData: Certification[] = [
     image: '/dilesin.jpg',
   },
   {
+    id: 'pomprov-jatim-2025',
+    title:
+      'Pekan Olahraga Mahasiswa Provinsi Jawa Timur III (POMPROV III) 2025 - Cabang Olahraga E-sport',
+    issuer: 'BAPOMI Jawa Timur',
+    date: 'Jun 2025',
+    credentialId: '049/BAPOMI/JTM/V/2025',
+    skills: ['Esports Competition', 'Team Strategy', 'University Representative'],
+    file: '/pomprov-jatim-2025.pdf',
+    image: '/pomprov-jatim-2025.jpg',
+  },
+  {
     id: 'ptma-esport-2024',
     title: 'Lomba E-Sport Nasional PTMA 2024',
     issuer: 'Puspresma PTMA & Universitas Muhammadiyah Surakarta',

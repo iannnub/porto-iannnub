@@ -37,7 +37,7 @@ const ProjectCard = memo(function ProjectCard({
         <button
           type="button"
           onClick={() => imageCount > 0 && onOpenGallery(project)}
-          aria-label={`Open screenshot gallery for ${project.title}`}
+          aria-label={`Open gallery for ${project.title} (${imageCount} ${imageCount === 1 ? 'Screen' : 'Screens'})`}
           className="relative w-full aspect-[16/10] bg-[#0A0A0F] border-b border-white/10 overflow-hidden text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-blue"
         >
           <img

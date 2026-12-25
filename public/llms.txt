@@ -41,6 +41,7 @@
 - IBM SkillsBuild: Introduction to Large Language Models (Oct 2026, ID: ALM-COURSE_4058915).
 - Dicoding Academy: AWS Cloud Certifications (ID: 07Z676LJJPQR).
 - Google Cloud: Google Cloud Computing & Data Analytic.
+- BAPOMI Jawa Timur: Pekan Olahraga Mahasiswa Provinsi Jawa Timur III (POMPROV III) 2025 E-sport (May - Jun 2025, ID: 049/BAPOMI/JTM/V/2025).
 - Puspresma PTMA & UMS: Lomba E-Sport Nasional PTMA 2024 (Dec 2024, ID: 0189/Pusprema PTMA/XII/2024).
 - BAPOMI Jawa Timur: Pekan Olahraga Mahasiswa Provinsi Jawa Timur II (POMPROV JATIM II) E-Sport (Jul 2023, ID: 037/BAPOMI/JTM/VII/2023).
 

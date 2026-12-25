@@ -416,7 +416,7 @@ server.listen(PORT, '127.0.0.1', async () => {
         if (allTab) allTab.click();
         await new Promise(r => setTimeout(r, 400));
 
-        const screenBtn = pSection.querySelector('button[aria-label^="Open screenshot gallery"]');
+        const screenBtn = pSection.querySelector('button[aria-label^="Open gallery"]');
         if (!screenBtn) return JSON.stringify({ opened: false });
         screenBtn.click();
         await new Promise(r => setTimeout(r, 500));
