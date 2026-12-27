@@ -107,5 +107,7 @@ export const experienceData: Experience[] = [
       'Conducted structured analytical match review sessions, strategy drafting, and teamwork communication training.',
     ],
     skills: ['Team Leadership', 'Strategic Planning', 'Coaching', 'Communication'],
+    proofImage: '/assets/experience/smpn2-esport-juara.webp',
+    proofCaption: '1st Place & MVP documentation - SMPN 2 Balung Mobile Legends Esports Team',
   },
 ];

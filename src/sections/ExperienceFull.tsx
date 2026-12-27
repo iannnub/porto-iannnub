@@ -138,7 +138,7 @@ export function ExperienceFull({ data = experienceData }: { data?: Experience[] 
                       {exp.company} • {exp.type}
                     </p>
                   </div>
-                  <div className="text-left md:text-right font-mono text-sm text-secondary">
+                  <div className="text-left md:text-right font-mono text-sm text-secondary shrink-0">
                     <p>{exp.date}</p>
                     <p>{exp.location}</p>
                   </div>
@@ -160,6 +160,39 @@ export function ExperienceFull({ data = experienceData }: { data?: Experience[] 
                     </Badge>
                   ))}
                 </div>
+                {exp.proofImage && (
+                  <figure className="mt-5 relative z-10 rounded-xl overflow-hidden border border-white/10 bg-[#0A0A0F]">
+                    <a
+                      href={exp.proofImage}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block h-44 md:h-52 w-full overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-blue"
+                    >
+                      <img
+                        src={exp.proofImage}
+                        alt={exp.proofCaption || `${exp.title} documentation`}
+                        width={960}
+                        height={540}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-full object-cover object-center transition-transform duration-300 hover:scale-[1.03]"
+                      />
+                    </a>
+                    {exp.proofCaption && (
+                      <figcaption className="px-3 py-1.5 text-xs font-mono text-secondary border-t border-white/10 flex items-center justify-between gap-2">
+                        <span>{exp.proofCaption}</span>
+                        <a
+                          href={exp.proofImage}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="shrink-0 inline-flex items-center min-h-[44px] px-2 -my-1.5 text-accent-blue-glow hover:text-white underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded"
+                        >
+                          Full photo
+                        </a>
+                      </figcaption>
+                    )}
+                  </figure>
+                )}
               </Card>
             </div>
           );

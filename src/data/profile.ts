@@ -21,7 +21,7 @@ export const profileData: Profile = {
     linkedin: 'https://www.linkedin.com/in/iannnub/',
     github: 'https://github.com/iannnub',
     email: 'iannnubb@gmail.com',
-    phone: '+6282132167400',
+    phone: '+6281216717641',
     resume: '/assets/cv/SeptianPutraRachmanHakim_CV.pdf',
     portfolioPdf: '/assets/cv/SeptianPutraRachmanHakim_Portfolio_new.pdf',
     instagram: 'https://www.instagram.com/iannnub/',

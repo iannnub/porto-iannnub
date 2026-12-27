@@ -4,6 +4,7 @@ import path from 'node:path';
 import { certificationsData } from '../../src/data/certifications';
 import { projectsData } from '../../src/data/projects';
 import { profileData } from '../../src/data/profile';
+import { experienceData } from '../../src/data/experience';
 
 const publicDir = path.resolve(__dirname, '../../public');
 
@@ -53,6 +54,17 @@ describe('Public Assets Integrity Check', () => {
       const exists = fs.existsSync(fullPath);
       expect(exists, `Portfolio PDF missing: ${profileData.socials.portfolioPdf}`).toBe(true);
     }
+  });
+
+  it('all experience proof images exist on disk', () => {
+    experienceData.forEach((exp) => {
+      if (exp.proofImage) {
+        const relativePath = exp.proofImage.replace(/^\//, '');
+        const fullPath = path.join(publicDir, relativePath);
+        const exists = fs.existsSync(fullPath);
+        expect(exists, `Experience proof image missing: ${exp.proofImage} in ${exp.id}`).toBe(true);
+      }
+    });
   });
 
   it('essential static assets exist (spiderman, spiderman webp, engine audio, favicon)', () => {

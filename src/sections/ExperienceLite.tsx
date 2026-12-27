@@ -102,6 +102,39 @@ export function ExperienceLite() {
                         </Badge>
                       ))}
                     </div>
+                    {exp.proofImage && (
+                      <figure className="mt-5 rounded-xl overflow-hidden border border-white/10 bg-[#0A0A0F]">
+                        <a
+                          href={exp.proofImage}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="block aspect-[16/9] overflow-hidden focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-accent-blue group"
+                        >
+                          <img
+                            src={exp.proofImage}
+                            alt={exp.proofCaption || `${exp.title} documentation`}
+                            width={960}
+                            height={540}
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]"
+                          />
+                        </a>
+                        {exp.proofCaption && (
+                          <figcaption className="px-3 py-2 text-xs font-mono text-secondary border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+                            <span>{exp.proofCaption}</span>
+                            <a
+                              href={exp.proofImage}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="shrink-0 self-start sm:self-auto inline-flex items-center min-h-[44px] sm:px-2 -my-1.5 text-accent-blue-glow hover:text-white underline-offset-4 hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent-blue rounded"
+                            >
+                              Full photo
+                            </a>
+                          </figcaption>
+                        )}
+                      </figure>
+                    )}
                   </Card>
                 </div>
               </div>

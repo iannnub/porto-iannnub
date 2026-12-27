@@ -30,6 +30,8 @@ export interface Experience {
   location: string;
   bullets: string[];
   skills: string[];
+  proofImage?: string;
+  proofCaption?: string;
 }
 
 export type ProjectCategory = 'AI & Data' | 'Enterprise & ERP' | 'Gov & EdTech' | 'Web & Consumer';
